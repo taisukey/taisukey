@@ -16,6 +16,7 @@
                                                        skill-hub (a catalog of agent skills),
                                                        tabrelay (hand a web page to your agent)
                               Contact.Web: ........... studiotico.com
+                              Contact.Zenn: .......... zenn.dev/taisukey
                               Contact.Ko-fi: ......... ko-fi.com/taisukey
 
                               GitHub Stats
