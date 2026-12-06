@@ -24,3 +24,14 @@
                               Repos: 6 | Stars: 6 | Followers: 12
                               Commits (public): 691
 ```
+
+<!-- WAKATIME-START -->
+```
+WakaTime - last 30 days (measured)
+----------------------------------
+Total: 86 hrs (Mac 67h / Linux 20h)
+Apps: Obsidian 45h, Chrome 20h, Mail 11h
+AI lines: 3,548 (DeepSeek 3,248, GPT 270, MiMo 17)
+Human lines: 2,210
+```
+<!-- WAKATIME-END -->
