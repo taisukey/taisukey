@@ -13,6 +13,7 @@ The API credential comes from the WAKATIME_API_KEY environment variable
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -28,8 +29,17 @@ def fetch_summaries(api_key, start, end):
         f"?start={start}&end={end}&api_key={api_key}"
     )
     req = urllib.request.Request(url, headers={"User-Agent": "profile-wakatime/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return json.load(resp)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            return json.load(resp)
+    except urllib.error.HTTPError as exc:
+        if exc.code in (401, 403):
+            raise SystemExit(
+                f"WakaTime API returned {exc.code}. The WAKATIME_API_KEY secret "
+                "must be a personal OAuth token from https://wakatime.com/oauth "
+                "(the classic API key is write-only and cannot read summaries)."
+            )
+        raise
 
 
 def unwrap_days(payload):
@@ -85,6 +95,12 @@ def build_block(days):
         "----------------------------------",
         f"Total: {hours(total_s)} hrs ({os_text})",
         f"Apps: {apps_text}",
+    ]
+    categories = dict(aggregate(days, "categories"))
+    ai_coding_s = categories.get("AI Coding", 0)
+    if ai_coding_s > 0:
+        lines.append(f"AI Coding: {hours(ai_coding_s)} hrs (category)")
+    lines += [
         f"AI lines: {ai_lines:,} ({models_text})",
         f"Human lines: {human_lines:,}",
     ]

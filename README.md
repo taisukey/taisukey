@@ -10,6 +10,11 @@
   o------o------o------o      Uptime: ................ 16 years on GitHub (since 2010)
                               Languages.Real: ........ Japanese (native), English, Italian
                               Languages.Code: ........ Rust, Python, JavaScript
+                              Terminal: .............. Rex
+                              Agent Harnesses: ....... Muse, Opencode, Copilot CLI,
+                                                       Antigravity, Claude Desktop
+                              Local LLMs: ............ LFM3-VL, BGE-M3, Qwen3-Embedding 0.6B,
+                                                       EmbeddingGemma 2 (Ollama)
                               Open Source: ........... keifu (lineage graphs),
                                                        keifu-3d (3D lineage viewer),
                                                        chat-map (chat threads as maps),
@@ -31,6 +36,7 @@ WakaTime - last 30 days (measured)
 ----------------------------------
 Total: 86 hrs (Mac 67h / Linux 20h)
 Apps: Obsidian 45h, Chrome 20h, Mail 11h
+AI Coding: 8 hrs (category)
 AI lines: 3,548 (DeepSeek 3,248, GPT 270, MiMo 17)
 Human lines: 2,210
 ```
