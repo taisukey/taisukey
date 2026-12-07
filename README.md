@@ -41,3 +41,5 @@ AI lines: 3,548 (DeepSeek 3,248, GPT 270, MiMo 17)
 Human lines: 2,210
 ```
 <!-- WAKATIME-END -->
+
+<img src="https://umami.studiotico.com/p/github-readme" alt="" />
