@@ -10,7 +10,7 @@
   o------o------o------o      Uptime: ................ 16 years on GitHub (since 2010)
                               Languages.Real: ........ Japanese (native), English, Italian
                               Languages.Code: ........ Rust, Python, JavaScript
-                              Terminal: .............. Rex
+                              Terminal: .............. Rex (M1 Mac Mini), Ghostty (MX Linux)
                               Agent Harnesses: ....... Muse, Opencode, Copilot CLI,
                                                        Antigravity, Claude Desktop
                               Local LLMs: ............ LFM3-VL, BGE-M3, Qwen3-Embedding 0.6B,
