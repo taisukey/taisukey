@@ -13,6 +13,7 @@
                               Terminal: .............. Rex (M1 Mac Mini), Ghostty (MX Linux)
                               Agent Harnesses: ....... Muse, Opencode, Copilot CLI,
                                                        Antigravity, Claude Desktop
+                              Cloud LLMs: ............ Claude, DeepSeek V4, GPT, MiMo
                               Local LLMs: ............ LFM3-VL, BGE-M3, Qwen3-Embedding 0.6B,
                                                        EmbeddingGemma 2 (Ollama)
                               Open Source: ........... keifu (lineage graphs),
