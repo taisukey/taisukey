@@ -16,7 +16,6 @@
                               Cloud LLMs: ............ Muse Wonder, Muse Spark, Claude,
                                                        DeepSeek V4, GPT, MiMo
                               Local LLMs: ............ LFM3-VL, BGE-M3, Qwen3-Embedding 0.6B,
-                                                       EmbeddingGemma 2 (Ollama)
                               Open Source: ........... keifu (lineage graphs),
                                                        keifu-3d (3D lineage viewer),
                                                        chat-map (chat threads as maps),
