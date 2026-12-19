@@ -35,11 +35,11 @@
 ```
 WakaTime - last 30 days (measured)
 ----------------------------------
-Total: 86 hrs (Mac 67h / Linux 20h)
-Apps: Obsidian 45h, Chrome 20h, Mail 11h
-AI Coding: 8 hrs (category)
-AI lines: 3,548 (DeepSeek 3,248, GPT 270, MiMo 17)
-Human lines: 2,210
+Total: 92 hrs (Mac 68h / Linux 24h)
+Apps: Obsidian 49h, Chrome 24h, Mail 10h
+AI Coding: 10 hrs (category)
+AI lines: 3,350 (DeepSeek 3,109, GPT 227, Opencode-Cli 16)
+Human lines: 7,806
 ```
 <!-- WAKATIME-END -->
 
