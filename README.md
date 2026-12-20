@@ -1,4 +1,4 @@
-<!-- Profile README. Stats are real values read from the GitHub API on 2026-12-05. -->
+<!-- Profile README. Stats are real values read from the GitHub API on 2026-12-20. -->
 
 ```
 #####  #####  .####  .###.    taisukey@github
@@ -20,15 +20,16 @@
                                                        keifu-3d (3D lineage viewer),
                                                        chat-map (chat threads as maps),
                                                        skill-hub (a catalog of agent skills),
-                                                       tabrelay (hand a web page to your agent)
+                                                       tabrelay (hand a web page to your agent),
+                                                       compactshelf (a small parts shelf)
                               Contact.Web: ........... studiotico.com
                               Contact.Zenn: .......... zenn.dev/taisukey
                               Contact.Ko-fi: ......... ko-fi.com/taisukey
 
                               GitHub Stats
                               ---------------
-                              Repos: 6 | Stars: 6 | Followers: 12
-                              Commits (public): 691
+                              Repos: 15 | Stars: 19 | Followers: 12
+                              Commits (public): 1,434
 ```
 
 <!-- WAKATIME-START -->
