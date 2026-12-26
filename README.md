@@ -26,6 +26,7 @@
                               Contact.Web: ........... studiotico.com
                               Contact.Zenn: .......... zenn.dev/taisukey
                               Contact.Ko-fi: ......... ko-fi.com/taisukey
+                              Contact.BuyMeACoffee: .. buymeacoffee.com/taisukey
 
                               GitHub Stats
                               ---------------
